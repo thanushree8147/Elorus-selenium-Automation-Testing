@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<listeners>
+<listener class-name="qsp.elorus.listener.elorusListener"></listener></listeners>
+  <test thread-count="5" name="Test">
+  <parameter name="BrowserName" value="Chrome"></parameter>
+  <classes>
+  <class name="qsp.elorus.scripts.elorousloginscript"></class>
+  <class name="qsp.elorus.scripts.elorouslogoutscript"></class>
+  <class name="qsp.elorus.contactScripts.elorousaddcontactscript"></class>
+  </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
